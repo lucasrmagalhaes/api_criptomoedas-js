@@ -17,6 +17,8 @@
             <div id='coins'></div>
         </div>
 
+        <!-- Arquivo local com a API Key (copiar de config.example.js). -->
+        <script type="text/javascript" src="config.js"></script>
         <script type="text/javascript">
         
         /*
@@ -30,9 +32,11 @@
          * URL: https://www.bootstrapcdn.com/
          */
 
-        // My API Key
-        var apikey = {
-            key: 'aec282ac-5012-4fa9-876a-185fd8e8031b'
+        // My API Key: definida no arquivo local config.js
+        if (typeof apikey === 'undefined' || !apikey.key) {
+            document.getElementById("coins").innerHTML =
+                'API Key não configurada. Copie o arquivo config.example.js para config.js e informe a sua key.';
+            throw new Error('API Key não configurada: copie config.example.js para config.js.');
         }
 
         // GET Fetch Requisition

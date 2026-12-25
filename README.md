@@ -4,6 +4,8 @@
 
 ### API:
 - Realizar o cadastro ou login para resgatar sua key.
+- Copiar o arquivo `config.example.js` para `config.js` e informar a key no campo `key`.
+- O `config.js` não é versionado (está no `.gitignore`); sem ele a página mostra um aviso no lugar das moedas.
 
 URL: https://pro.coinmarketcap.com/
 
